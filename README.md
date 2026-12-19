@@ -1,4 +1,17 @@
 # Relational Identity Structure (RIS)
+
+<p align="left">
+  <a href="https://github.com/antofallea/relational-identity-structure/actions/workflows/ci.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/antofallea/relational-identity-structure/ci.yml?style=for-the-badge&label=CI&logo=githubactions" alt="CI" />
+  </a>
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/DBLP--ACM-0.991_F1-0ea5e9?style=for-the-badge" alt="DBLP-ACM 0.991 F1" />
+  <a href="https://github.com/antofallea/relational-identity-structure/releases">
+    <img src="https://img.shields.io/github/v/release/antofallea/relational-identity-structure?style=for-the-badge&color=00c835" alt="Release" />
+  </a>
+  <img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge" alt="MIT License" />
+</p>
+
 <img width="2816" height="1536" alt="RIS_example" src="https://github.com/user-attachments/assets/6645fded-c1b8-4a0e-ae9f-b5dcccae9239" />
 
 ## Reproducibility status
