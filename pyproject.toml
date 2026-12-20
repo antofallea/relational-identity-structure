@@ -27,3 +27,7 @@ Repository = "https://github.com/antofallea/relational-identity-structure"
 [tool.setuptools]
 packages = ["ris"]
 package-dir = { "ris" = "src" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
