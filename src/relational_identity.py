@@ -3,14 +3,15 @@ import json
 import hashlib
 from typing import Dict, Iterable, List, Tuple, Optional
 import os
+import sys
 
 try:
     import hnswlib
     HNSW_AVAILABLE = True
 except ImportError:
     HNSW_AVAILABLE = False
-    print("[WARNING] hnswlib not found. Semantic search will use O(n) fallback.")
-    print("          Install with: pip install hnswlib")
+    print("[WARNING] hnswlib not found. Semantic search will use O(n) fallback.", file=sys.stderr)
+    print("          Install with: pip install hnswlib", file=sys.stderr)
 
 
 class RelationalIdentityStructure:

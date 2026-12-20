@@ -18,11 +18,17 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install core dependencies
-        run: python -m pip install --upgrade pip numpy pytest
+      - name: Install package and test dependencies
+        run: python -m pip install --upgrade pip && python -m pip install -e ".[dev]"
 
       - name: Syntax check all Python modules
-        run: python -m py_compile src/*.py examples/*.py experiments/*.py
+        run: python -m py_compile src/*.py tests/*.py examples/*.py experiments/*.py
+
+      - name: Run unit and MCP stdio tests
+        run: pytest -v
+
+      - name: Verify installed ris-mcp CLI entrypoint
+        run: ris-mcp --help
 
       - name: Run Alice-Charlie example smoke test
         run: PYTHONPATH=src python examples/alice_charlie.py

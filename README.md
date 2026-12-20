@@ -5,6 +5,7 @@
     <img src="https://img.shields.io/github/actions/workflow/status/antofallea/relational-identity-structure/ci.yml?style=for-the-badge&label=CI&logo=githubactions" alt="CI" />
   </a>
   <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/MCP-Stdio_Server-7c3aed?style=for-the-badge" alt="MCP Server" />
   <img src="https://img.shields.io/badge/DBLP--ACM-0.991_F1-0ea5e9?style=for-the-badge" alt="DBLP-ACM 0.991 F1" />
   <a href="https://github.com/antofallea/relational-identity-structure/releases">
     <img src="https://img.shields.io/github/v/release/antofallea/relational-identity-structure?style=for-the-badge&color=00c835" alt="Release" />
@@ -112,6 +113,42 @@ python examples/alice_charlie.py
 exact linear scan for `who_am_i`; no performance claim for HNSW is made by the
 current benchmark.
 
+## Model Context Protocol (MCP) Server
+
+RIS includes a local **stdio MCP server** (`ris-mcp`) with no extra MCP SDK dependencies (requires only Python 3.10+ and NumPy; no API keys or external database). AI agents in Claude Desktop, Cursor, Windsurf, Codex, and other stdio MCP clients can build relational identity graphs, compare entity signatures, retrieve nearest matches, and perform type-safe entity merges with optional atomic JSON persistence.
+
+**Installation:**
+
+```bash
+pip install git+https://github.com/antofallea/relational-identity-structure.git
+```
+
+**Exposed MCP tools:**
+
+- `insert_entity` — insert a typed entity node (`entity_type`, optional `attributes`).
+- `connect_entities` — add or update a weighted undirected relation between two entities and recompute signatures.
+- `disconnect_entities` — remove a relation between two entities and refresh signatures.
+- `find_similar` — query top-`k` entities by relational-signature cosine similarity (with optional `same_type_only` filtering).
+- `compare_entities` — compute exact signature cosine similarity and check RIS merge preconditions.
+- `merge_entities` — explicitly merge compatible same-type entities (`>=2` relations and similarity above threshold; irreversible).
+- `inspect_entity` — resolve merged aliases and inspect metadata, active relations, and signature norm.
+- `graph_stats` — inspect node counts, alias counts, edges, entity types, and active configuration.
+
+**Claude Desktop / Cursor / MCP client config (`mcpServers`):**
+
+```json
+{
+  "mcpServers": {
+    "ris": {
+      "command": "ris-mcp",
+      "args": ["--state-path", "/path/to/ris-graph.json"]
+    }
+  }
+}
+```
+
+Or run directly from a repository checkout without installing the console script: `python -m src.mcp_server --state-path ./ris-graph.json`. Pass `--no-auto-merge` to disable automatic merges on `connect_entities` and control merges explicitly via `merge_entities`.
+
 ## Reproducing the benchmark
 
 The experiment uses the public fixed-split tasks published by
@@ -204,6 +241,9 @@ performance relative to trained ER systems.
 ## Repository layout
 
 - `src/relational_identity.py` — RIS prototype.
+- `src/mcp_server.py` — stdio JSON-RPC 2.0 MCP server (`ris-mcp`) with optional atomic JSON persistence.
+- `tests/test_mcp_server.py` — unit and stdio subprocess round-trip tests for `ris-mcp`.
+- `pyproject.toml` — packaging metadata and `ris-mcp` console script entrypoint.
 - `examples/alice_charlie.py` — minimal merge demonstration.
 - `experiments/run_benchmarks.py` — download and benchmark runner.
 - `experiments/run_streaming_benchmark.py` — end-to-end online merge runner.

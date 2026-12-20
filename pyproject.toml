@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "relational-identity-structure"
+version = "2.2.0"
+description = "Entity resolution research prototype using relational identity signatures with a stdio MCP server"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Antonio Fallea" }]
+dependencies = [
+  "numpy>=1.21.0",
+]
+
+[project.optional-dependencies]
+hnsw = ["hnswlib>=0.7.0"]
+dev = ["pytest>=7.0.0"]
+
+[project.scripts]
+ris-mcp = "ris.mcp_server:main"
+
+[project.urls]
+Repository = "https://github.com/antofallea/relational-identity-structure"
+
+[tool.setuptools]
+packages = ["ris"]
+package-dir = { "ris" = "src" }
