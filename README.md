@@ -1,4 +1,6 @@
 # Relational Identity Structure (RIS)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-antofallea-relational-identity-structure-bd857624/badge.svg)](https://www.tensorblock.co/mcp/servers/github-antofallea-relational-identity-structure-bd857624)
+
 
 <p align="left">
   <a href="https://github.com/antofallea/relational-identity-structure/actions/workflows/ci.yml">
