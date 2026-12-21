@@ -1,6 +1,4 @@
 # Relational Identity Structure (RIS)
-[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-antofallea-relational-identity-structure-bd857624/badge.svg)](https://www.tensorblock.co/mcp/servers/github-antofallea-relational-identity-structure-bd857624)
-
 
 <p align="left">
   <a href="https://github.com/antofallea/relational-identity-structure/actions/workflows/ci.yml">
@@ -13,6 +11,29 @@
     <img src="https://img.shields.io/github/v/release/antofallea/relational-identity-structure?style=for-the-badge&color=00c835" alt="Release" />
   </a>
   <img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge" alt="MIT License" />
+</p>
+
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-antofallea-relational-identity-structure-bd857624/badge.svg)](https://www.tensorblock.co/mcp/servers/github-antofallea-relational-identity-structure-bd857624)
+
+<p align="left">
+  <a href="https://github.com/MigoXLab/awesome-data-quality/pull/53">
+    <img src="https://img.shields.io/badge/Listed_In-Awesome_Data_Quality_(MigoXLab)-0ea5e9?style=flat-square&logo=awesomelists&logoColor=white" alt="MigoXLab awesome-data-quality" />
+  </a>
+  <a href="https://github.com/TensorBlock/awesome-mcp-servers/pull/11153">
+    <img src="https://img.shields.io/badge/Listed_In-TensorBlock_Awesome_MCP-7c3aed?style=flat-square&logo=awesomelists&logoColor=white" alt="TensorBlock awesome-mcp-servers" />
+  </a>
+  <a href="https://github.com/abordage/awesome-mcp/pull/477">
+    <img src="https://img.shields.io/badge/Listed_In-abordage_Awesome_MCP-0284c7?style=flat-square&logo=awesomelists&logoColor=white" alt="abordage awesome-mcp" />
+  </a>
+  <a href="https://github.com/AIAnytime/Awesome-MCP-Servers/pull/1312">
+    <img src="https://img.shields.io/badge/Listed_In-AIAnytime_Awesome_MCP-00c835?style=flat-square&logo=awesomelists&logoColor=white" alt="AIAnytime Awesome-MCP-Servers" />
+  </a>
+  <a href="https://github.com/mcpHQ/awesome-mcp-servers/pull/1843">
+    <img src="https://img.shields.io/badge/Listed_In-mcpHQ_Awesome_MCP-f59e0b?style=flat-square&logo=awesomelists&logoColor=black" alt="mcpHQ awesome-mcp-servers" />
+  </a>
+  <a href="https://github.com/Sagargupta16/awesome-mcp-servers/pull/1420">
+    <img src="https://img.shields.io/badge/Listed_In-Sagargupta16_Awesome_MCP-10b981?style=flat-square&logo=awesomelists&logoColor=white" alt="Sagargupta16 awesome-mcp-servers" />
+  </a>
 </p>
 
 <img width="2816" height="1536" alt="RIS_example" src="https://github.com/user-attachments/assets/6645fded-c1b8-4a0e-ae9f-b5dcccae9239" />
